@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Budget Tracker - Team Software Expenses',
-  description: 'Track and manage software budget for internal company teams',
+  description: 'Track and manage software budget for Tsar Team',
 }
 
 export default function RootLayout({
